@@ -26,7 +26,7 @@ A microservices-based backend system built around **Spring Cloud Gateway** that 
 The system consists of three independent Spring Boot applications:
 
 * **Gateway** - Handles routing, authentication, filters, and rate limiting.
-* **User Service** - Backend service responsible for user-related APIs.
+* **User Service** - Backend service responsible for user-related APIs (Here I only used a single api call and scale it later).
 * **Order Service** - Backend service responsible for order-related APIs.
 
 The gateway hides internal services from clients and provides a centralized place for security and request management.
@@ -35,7 +35,7 @@ The gateway hides internal services from clients and provides a centralized plac
 
 # Gateway Service
 
-The gateway is implemented using Spring Cloud Gateway and Spring WebFlux.
+The gateway is implemented using Spring Cloud Gateway.
 
 Responsibilities:
 
@@ -129,7 +129,6 @@ GET /orders
 * Java 17
 * Spring Boot
 * Spring Cloud Gateway
-* Spring WebFlux
 * Spring Security
 * JWT
 
@@ -138,10 +137,6 @@ GET /orders
 * Redis
 * Docker
 * Docker Compose
-
-### Build
-
-* Maven
 
 ---
 
