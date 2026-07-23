@@ -1,12 +1,15 @@
-# Maven
 target/
-*.jar
 *.class
 
-# IntelliJ
+.mvn/
+!mvnw
+!mvnw.cmd
+
 .idea/
 *.iml
 
-# OS
+.vscode/
+
+.env
+
 .DS_Store
-Thumbs.db
